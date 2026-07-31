@@ -37,7 +37,7 @@ jobs:
           restore-keys: gradle-
 
       - name: Build App
-        run: flutter build appbundle --release --flavor prod --dart-define=env=prod --obfuscate --split-debug-info symbols
+        run: flutter build appbundle --release --dart-define=env=prod --obfuscate --split-debug-info symbols
 
       - name: Upload build artifact
         uses: actions/upload-artifact@v7
